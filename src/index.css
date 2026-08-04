@@ -1,0 +1,117 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Premium dark romantic theme with vibrant highlights */
+    --background: 270 25% 6%;
+    --foreground: 0 0% 98%;
+
+    --card: 270 20% 10%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 270 20% 8%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 330 85% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 270 15% 14%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 270 12% 18%;
+    --muted-foreground: 270 10% 55%;
+
+    --accent: 340 90% 65%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 85% 97%;
+
+    --border: 270 15% 18%;
+    --input: 270 15% 14%;
+    --ring: 330 85% 60%;
+
+    --radius: 1rem;
+
+    --sidebar-background: 270 25% 5%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 330 85% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 340 90% 65%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 270 15% 15%;
+    --sidebar-ring: 330 85% 60%;
+
+    --chart-1: 330 85% 60%;
+    --chart-2: 340 90% 65%;
+    --chart-3: 280 70% 55%;
+    --chart-4: 320 80% 58%;
+    --chart-5: 270 15% 40%;
+  }
+
+  .dark {
+    --background: 270 25% 4%;
+    --foreground: 0 0% 98%;
+
+    --card: 270 20% 8%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 270 20% 6%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 330 90% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 270 15% 12%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 270 12% 16%;
+    --muted-foreground: 270 10% 50%;
+
+    --accent: 340 95% 68%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 85% 97%;
+
+    --border: 270 15% 15%;
+    --input: 270 15% 12%;
+    --ring: 330 90% 65%;
+
+    --sidebar-background: 270 25% 3%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 330 90% 65%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 340 95% 68%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 270 15% 12%;
+    --sidebar-ring: 330 90% 65%;
+
+    --chart-1: 330 90% 65%;
+    --chart-2: 340 95% 68%;
+    --chart-3: 280 75% 60%;
+    --chart-4: 320 85% 62%;
+    --chart-5: 270 15% 35%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-heading, .font-serif {
+    font-family: 'Playfair Display', ui-serif, Georgia, serif;
+  }
+}

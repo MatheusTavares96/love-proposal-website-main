@@ -1,0 +1,3 @@
+# Netlify: send every route back to index.html so the site still works
+# when a visitor refreshes the page or opens a link directly.
+/*    /index.html   200
